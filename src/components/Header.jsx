@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import Events from "./Events";
+import Events from "../pages/Events";
 
 function Home({ events, favorites, onToggleFavorite }) {
   return (
