@@ -8,6 +8,7 @@ function SearchBar({ search, setSearch }) {
       placeholder="Rechercher un événement..."
       value={search}
       onChange={(e) => setSearch(e.target.value)}
+
     />
   );
 }
